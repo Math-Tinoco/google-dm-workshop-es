@@ -1,12 +1,27 @@
 {
 	"thresholds": {
-		"local": 0.4,
+		"local": 0.8,
 		"cloud": 0.7
 	},
 	"floors": [
 		{
 			"name": "Entrada",
 			"description": "La puerta a la calle. Me voy, quiero salir, bajo a la calle, me voy a casa.",
+			"closed": false
+		},
+		{
+			"name": "Psicologia",
+			"description": "En este piso, la gente viene a desahogarse, habla de sus problemas",
+			"closed": false
+		},
+		{
+			"name": "Laboratorios",
+			"description": "En este piso se hacen los examenes correspondientes, para ser evaluadas\n",
+			"closed": false
+		},
+		{
+			"name": "Psiquiatra",
+			"description": "Cuando recibes medicina correspondiente a los examenes",
 			"closed": false
 		},
 		{
